@@ -4,7 +4,8 @@
     "types": ["vite/client"]
   },
   "include": [
-    "../../frameworks/react-vscode/src"
+    "../../frameworks/react-vscode/src",
+    "../../common/vscode-core/src"
   ],
   "exclude": [
     "../../**/*.spec.ts",

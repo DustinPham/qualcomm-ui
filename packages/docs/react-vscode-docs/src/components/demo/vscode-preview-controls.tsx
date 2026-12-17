@@ -6,6 +6,7 @@ import {VscodeThemeSelector} from "./vscode-theme-selector"
 
 interface Props {
   fontSize?: string
+  fontSizeLabel?: string
   onFontSizeChange?: (fontSize: string) => void
   onThemeChange?: (theme: string) => void
   theme?: string
@@ -18,6 +19,7 @@ export function getPreviewFontSize(value: string): number {
 
 export function VscodePreviewControls({
   fontSize,
+  fontSizeLabel = "Base font size (px)",
   onFontSizeChange,
   onThemeChange,
   theme,
@@ -30,7 +32,7 @@ export function VscodePreviewControls({
       {fontSize !== undefined && onFontSizeChange ? (
         <NumberInput
           className="w-40"
-          label="Base font size (px)"
+          label={fontSizeLabel}
           min={1}
           onValueChange={({value}) => onFontSizeChange(value)}
           size="sm"

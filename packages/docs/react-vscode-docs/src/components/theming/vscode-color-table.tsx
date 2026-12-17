@@ -5,10 +5,10 @@ import {useAtom} from "jotai"
 import {Table} from "@qualcomm-ui/react/table"
 
 import {VscodePreviewControls} from "../demo/vscode-preview-controls"
+import {previewThemeAtom} from "../demo/vscode-preview-state"
 
 import {VscodeColorPreview} from "./vscode-color-preview"
 import {VscodeDocsTable} from "./vscode-docs-table"
-import {previewThemeAtom} from "./vscode-preview-theme"
 
 export interface VscodeColorData {
   role: string

@@ -4,6 +4,7 @@ export default {
   documentationScope: "all",
   moduleWhitelist: [
     "@qualcomm-ui/react-vscode",
+    "@qualcomm-ui/vscode-core",
     "@qualcomm-ui/react-core",
     "@qualcomm-ui/core",
     "@qualcomm-ui/dom",

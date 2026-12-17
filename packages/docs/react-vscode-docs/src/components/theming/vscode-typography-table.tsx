@@ -1,11 +1,14 @@
 import type {ReactNode} from "react"
 
+import {useAtom} from "jotai"
+
 import {Table} from "@qualcomm-ui/react/table"
 
 import {VscodePreviewControls} from "../demo/vscode-preview-controls"
+import {previewFontSizeAtom} from "../demo/vscode-preview-state"
 
 import {VscodeDocsTable} from "./vscode-docs-table"
-import {TypographySize, useTypographyPreview} from "./vscode-typography-preview"
+import {TypographySize} from "./vscode-typography-preview"
 
 export interface VscodeTypographyData {
   size: number
@@ -21,7 +24,7 @@ export function VscodeTypographyTable({
   data: readonly VscodeTypographyData[]
   showWeight?: boolean
 }): ReactNode {
-  const {fontSize, setFontSize} = useTypographyPreview()
+  const [fontSize, setFontSize] = useAtom(previewFontSizeAtom)
 
   return (
     <div className="vscode-preview-table vscode-typography-table">
