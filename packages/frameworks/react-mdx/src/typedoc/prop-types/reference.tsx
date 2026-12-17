@@ -54,16 +54,6 @@ export function Reference({disableReferenceExpansion, prop}: Props): ReactNode {
     )
   }
 
-  if (prop.resolvedType.type === "Codicon") {
-    return (
-      <pre className="qui-docs-code font-code-demo fit">
-        <Link render={<RenderLink href="/components/icon#icon-search" />}>
-          Codicon
-        </Link>
-      </pre>
-    )
-  }
-
   if (prop.resolvedType.type === "CSSProperties") {
     return (
       <DocsExternalLink

@@ -9,7 +9,7 @@ export interface VscodeIconApiProps {
   /**
    * The Codicon name.
    *
-   * @custom Codicon
+   * @inheritDoc
    */
   icon: Codicon
 
